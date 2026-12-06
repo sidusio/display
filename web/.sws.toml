@@ -1,0 +1,9 @@
+# Read by static-web-server (renaissance argo/lib/static-site) at startup. Only page and header
+# settings belong here: the component sets the server settings, and this file would override them.
+
+[advanced]
+
+# Nothing is content-hashed, so revalidate everything; a 304 is cheap.
+[[advanced.headers]]
+source = "**"
+headers = { Cache-Control = "no-cache" }
